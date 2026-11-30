@@ -190,7 +190,6 @@ Não deixe emoções, sentimentos pessoais e nem pessoas de fora estragarem quem
 
 Se a vida fosse um jogo de vídeo game, você desistiria no primeiro Boss? Ou iria descobrir uma forma de ganhar dele?.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "gustavo.14050@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -343,7 +342,6 @@ A cada pessoa, lugar, encontro e memória que atravessou minha vida, deixo minha
 
 Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de alguém que tornou a minha vida mais bonita..
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "lauradrmoreira@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -361,7 +359,6 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     legendas: ["Foto de perfil", "Mept", "Feira de ciências", "Fotos para a Formatura", "JEIF"],  // 1 legenda por foto
     texto: `Aqui é campeão da Mept, primeiro título de São Borja pela a Mostra de Foguetes, É OS CARDIAIS, 253 metros.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "luis.00019@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -379,7 +376,6 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     legendas: ["Foto de perfil", "Gincana do 3º ano", "Trote terceirão", "Trote times", "Formatura"],  // 1 legenda por foto
     texto: `Sem mensagem.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "luisfernandopflores@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -440,6 +436,7 @@ que a vida lá fora espera por ti.
 Fecha a janela, segue teu balanço,
 
 e quando voltar, eu tô logo aqui`,
+       
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:demattosr76@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/rafael.sz24" }
@@ -532,8 +529,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/vitoria-bonato/vi5.jpeg", "img/vitoria-bonato/vi1.jpeg", "img/vitoria-bonato/vi2.jpeg", "img/vitoria-bonato/vi3.jpeg", "img/vitoria-bonato/vi4.jpeg"],
     legendas: ["Foto de perfil", "Esse é o IFF.", "Formatura", "As migaloka", "lilita"],  // 1 legenda por foto
     texto: `Os três anos no IFFAR passaram muito rápido,  aprendi muito durante esses anos, agradeço aos professores por toda essa dedicação ao longo desta jornada!.
-
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "vitoria.73030@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -549,6 +545,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/yasmin-balefo/perfil.jpg", "img/yasmin-balefo/formatura1.jpg", "img/yasmin-balefo/formatura2.jpg", "img/yasmin-balefo/r3.jpg", "img/yasmin-balefo/ultimodia.jpg"],
     legendas: ["Foto de perfil", "Formatura 1", "Formatura 2", "Vitória da R3", "Último dia!"],  // 1 legenda por foto
     texto: `O IFF foi a oportunidade de viver experiências que vão muito além da sala de aula. Foram aprendizados, amizades, projetos, conquistas, sonhos e muito amadurecimento. Sou grata por todas as oportunidades que tive dentro dessa instituição e por cada professor incrível que contribuiu não apenas para o nosso conhecimento, mas também para a nossa formação como pessoas. Saio daqui levando muito mais do que conhecimento: levo histórias, pessoas, experiências e aprendizados que farão parte de quem sou daqui para frente.`,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:yasminmartinsmb@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/itsyassx_" },
