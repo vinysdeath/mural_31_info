@@ -99,17 +99,13 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "eduardo-quadros",
     nome: "Eduardo de Quadros",
     apelido: "Quadros",
-    cor: "#3d98ff",
-    frase: "É os guri.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
-
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+    cor: "#00008B",
+    frase: "De gurizão",
+    fotos: ["img/eduardo-quadros/quadrosball.jpg", "img/eduardo-quadros/q2.jpg", "img/eduardo-quadros/q3.jpg", "img/eduardo-quadros/q4.jpg", "img/eduardo-quadros/q5.jpg"],
+    legendas: ["", "", "", "", ""],  // 1 legenda por foto
+    texto: `É os guri do Grêmio`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "Instagram", link: "https://instagram.com/quadros7_" }
     ]
   },
   /* EMANUELLY DA ROSA DOS SANTOS */
@@ -548,17 +544,14 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "yasmin-balefo",
     nome: "Yasmin Martins Balefo",
     apelido: "Yas",
-    cor: "#cc3549ff",
-    frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
-
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+    cor: "#6b0a17",
+    frase: "A beleza de ser um eterno aprendiz.",
+    fotos: ["img/yasmin-balefo/perfil.jpg", "img/yasmin-balefo/formatura1.jpg", "img/yasmin-balefo/formatura2.jpg", "img/yasmin-balefo/r3.jpg", "img/yasmin-balefo/ultimodia.jpg"],
+    legendas: ["Foto de perfil", "Formatura 1", "Formatura 2", "Vitória da R3", "Último dia!"],  // 1 legenda por foto
+    texto: `O IFF foi a oportunidade de viver experiências que vão muito além da sala de aula. Foram aprendizados, amizades, projetos, conquistas, sonhos e muito amadurecimento. Sou grata por todas as oportunidades que tive dentro dessa instituição e por cada professor incrível que contribuiu não apenas para o nosso conhecimento, mas também para a nossa formação como pessoas. Saio daqui levando muito mais do que conhecimento: levo histórias, pessoas, experiências e aprendizados que farão parte de quem sou daqui para frente.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:yasminmartinsmb@gmail.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/itsyassx_" },
     ]
   }
 ];
