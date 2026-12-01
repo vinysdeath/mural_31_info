@@ -289,17 +289,17 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "kaua-pinto",
     nome: "Kauã Pinto Medeiros",
     apelido: "Pinto",
-    cor: "#c93636ff",
-    frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    cor: "#001969",
+    frase: "Os três anos mais absurdos da minha vida.",
+    fotos: ["img/pint0/p1nto.jpg", "img/pint0/p2nto.jpg", "img/pint0/p3nto.jpg", "img/pint0/p4nto.jpg", "img/pint0/p5nto.jpg"],
+    legendas: ["", "", "", "", ""],  // 1 legenda por foto
+    texto: `Três anos parecem pouco tempo quando colocados no papel, mas, quando olho para trás, tenho a impressão de que vivi muito mais do que consigo organizar em palavras. Foram anos de encontros, despedidas, descobertas, conquistas e histórias que, de alguma forma, acabaram se tornando parte de mim. Houve momentos em que a escola foi muito mais do que um lugar para estudar: foi palco de experiências que jamais imaginei viver.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:kauapintom@gmail.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/Kauamdros_" }
+      
     ]
   },
   /* KAUAN RAMOS FIGUEIRA */
