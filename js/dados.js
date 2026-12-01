@@ -162,7 +162,7 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     cor: "#5e1309",
     frase: "O tempo passa mas naqueles pequenos momentos éramos infinitos.",
     fotos: ["img/borges/borges1.jpg", "img/borges/borges2.jpg", "img/borges/borges3.jpg", "img/borges/borges4.jpg", "img/borges/borges5.jpg"],
-    legendas: ["GUSTAVO BORGES RIBEIRO", "Os 8 guerreiros da R3 que ajudaram na conquista do PENTA da melhor equipe do IFFAR", "Os melhores amigos são os que fazemos pelo caminho", "Os melhores grupos surgem do nada, no fim do ensino médio.", "A primeira e única festa de Halloween do IFFAR],  // 1 legenda por foto
+    legendas: ["GUSTAVO BORGES RIBEIRO", "Os 8 guerreiros da R3 que ajudaram na conquista do PENTA da melhor equipe do IFFAR", "Os melhores amigos são os que fazemos pelo caminho", "Os melhores grupos surgem do nada, no fim do ensino médio.", "A primeira e única festa de Halloween do IFFAR"],  // 1 legenda por foto
     texto: `Não tem.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
