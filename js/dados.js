@@ -162,14 +162,14 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     cor: "#cd1313",
     frase: "O tempo passa mas naqueles pequenos momentos éramos infinitos.",
     fotos: ["img/borges/borges1.jpg", "img/borges/borges2.jpg", "img/borges/borges3.jpg", "img/borges/borges4.jpg", "img/borges/borges5.jpg"],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    legendas: ["GUSTAVO BORGES RIBEIRO", "Os 8 guerreiros da R3 que ajudaram na conquista do PENTA da melhor equipe do IFFAR"", "Os melhores amigos são os que fazemos pelo caminho", "Os melhores grupos são aqueles que surgem do nada e justo no final do ensino médio... Esses são os Aidéticos na viagem do Descubra UFSM, pra sempre nas minhas melhores memórias", "A primeira e única festa de Halloween do IFFAR"],  // 1 legenda por foto
     texto: `Não tem.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/gustavobgrb" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "Instagram", link: "https://instagram.com/gustavobgrb" }
+
     ]
   },
   /* GUSTAVO GAMARRA FAGUNDES */
