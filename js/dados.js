@@ -83,15 +83,16 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     apelido: "Eduarda",
     cor: "#f99aaa",
     frase: "Vamo dalhê, pra não toma-lhê.",
-    fotos: ["img/eduarda/eduarda1.jpeg", "img/eduarda/eduarda2.jpg", "img/eduarda/eduarda3.jpeg", "img/eduarda/eduarda4.jpeg", "img/eduarda/eduarda5.jpeg"],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Levo do IFFar muito mais do que aprendizados. Levo amizades, lembranças, momentos especiais e pessoas que fizeram parte de uma das fases mais marcantes da minha vida. Sou grata por cada experiência, cada risada e por tudo que vivi aqui.
-
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+    fotos: ["img/eduarda/eduarda1.jpeg", "img/eduarda/eduarda2.jpg", "img/eduarda/eduarda3.jpeg", "img/eduarda/eduarda4.jpeg", "img/eduarda/eduarda5.jpg"],
+    legendas: ["", "", "", "", ""],  // 1 legenda por foto
+    texto: `Levo do IFFar muito mais do que aprendizados. Levo amizades, lembranças, momentos especiais e pessoas que fizeram parte de uma das fases mais marcantes da minha vida. Sou grata por cada experiência, cada risada e por tudo que vivi aq
+    
+    
+    `,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:eduarda.86006@aluno.iffar.edu.br" },
+      { rotulo: "Instagram", link: "https://instagram.com/eduarda_dschonwald" }
+   
     ]
   },
   /* EDUARDO DE QUADROS */
@@ -240,14 +241,13 @@ Instagram: @heitorstreck.`,
     cor: "#F8E45E",
     frase: "Só se vem bem com o coração, o essencial é invisível aos olhos...",
     fotos: ["img/isabelle/isabelle1.jpeg", "img/isabelle/isabelle2.jpg", "img/isabelle/isabelle3.jpeg", "img/isabelle/isabelle4.jpeg", "img/isabelle/isabelle5.jpg"],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    legendas: ["Formatura", "Aonde tudo aconteceu..", "Almoço simples no iff", "Basquete feminino - iffar 2026", "Viagem para a ufsm 2026"],  // 1 legenda por foto
+    texto: `Sem texto.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:isabelle.06014@aluno.iffar.edu.br" },
+   
     ]
   },
   /* JOSÉ MURIEL FAGUNDES BOEIRA */
