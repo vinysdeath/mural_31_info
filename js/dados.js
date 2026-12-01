@@ -72,8 +72,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     texto: ``,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "machbernardo@gmail.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      
     ]
   },
   /* EDUARDA DA SILVA SCHONWALD */
@@ -193,9 +192,9 @@ Se a vida fosse um jogo de vídeo game, você desistiria no primeiro Boss? Ou ir
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "gustavo.14050@aluno.iffar.edu.br" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "gustavo.14050@aluno.iffar.edu.br" }
+      
+      
     ]
   },
 
@@ -344,9 +343,8 @@ Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de algu�
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "lauradrmoreira@gmail.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "lauradrmoreira@gmail.com" }
+      
     ]
   },
   /* LUÍS FELIPE GRAICZIK DE MELO */
@@ -362,9 +360,9 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "luis.00019@aluno.iffar.edu.br" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "luis.00019@aluno.iffar.edu.br" }
+      
+   
     ]
   },
   /* LUÍS FERNANDO PEREIRA FLORES */
@@ -381,8 +379,8 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "luisfernandopflores@gmail.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      
+      
     ]
   },
   /* PIETRO ESCOBAR DA SILVA */
@@ -549,7 +547,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     legendas: ["Foto de perfil", "Esse é o IFF.", "Formatura", "As migaloka", "lilita"],  // 1 legenda por foto
     texto: `Os três anos no IFFAR passaram muito rápido,  aprendi muito durante esses anos, agradeço aos professores por toda essa dedicação ao longo desta jornada!.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "vitoria.73030@aluno.iffar.edu.br" },
    
