@@ -309,7 +309,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     apelido: "Kauazão",
     cor: "#CD0000",
     frase: "É a gurizadinha do mal.",
-    fotos: ["img/Kauan-ramos/ramos1.JPEG", "img/Kauan-ramos/ramos2.JPEG", "img/Kauan-ramos/ramos3.JPEG", "img/Kauan-ramos/ramos4.JPEG", "img/Kauan-ramos/ramos5.JPEG"],
+    fotos: ["img/Kauan-ramos/ramos1.jpeg", "img/Kauan-ramos/ramos2.jpeg", "img/Kauan-ramos/ramos3.jpeg", "img/Kauan-ramos/ramos4.jpeg", "img/Kauan-ramos/ramos5.jpeg"],
     legendas: ["Viajem do Descubra", "Gurizes da PPI", "Coelho", "Os piá", "Cachorro"],  // 1 legenda por foto
     texto: `E chegou ao fim o terceiro ano. Foram muitas aulas, provas, trabalhos, conversas e momentos que fizeram parte desses últimos anos. Depois de tudo que passamos, cada um agora vai seguir seu caminho. É estranho pensar que uma rotina que fez parte da nossa vida por tanto tempo agora está chegando ao fim..
 
