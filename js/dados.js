@@ -381,23 +381,11 @@ Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de algu�
     frase: "Algumas despedidas encerram capítulos, mas não apagam histórias.",
     fotos: ["img/pietro/pietro1.jpeg", "img/pietro/pietro2.jpeg", "img/pietro/pietro3.jpg", "img/pietro/pietro4.jpeg", "img/pietro/pietro5.jpeg"],
     legendas: ["Foto de perfil", "O início de tudo", "A PPI mais engraçada que participei", "Um dia qualquer de JEIF", "O último dia de aula com meu amor que conheci no IFFAR"],  // 1 legenda por foto
-    texto: `Chegou o momento de me despedir de uma das fases mais marcantes da minha vida: o IFFar.
-
-    Foram momentos de aprendizado, desafios, amizades, competições e histórias que levarei comigo para sempre. Os JEIF, os JERGS e as gincanas fizeram parte dessa caminhada, proporcionando risadas, emoções, conquistas e lembranças que jamais serão esquecidas.
-
+    texto:`Chegou o momento de me despedir de uma das fases mais marcantes da minha vida: o IFFar. Foram momentos de aprendizado, desafios, amizades, competições e histórias que levarei comigo para sempre. Os JEIF, os JERGS e as gincanas fizeram parte dessa caminhada, proporcionando risadas, emoções, conquistas e lembranças que jamais serão esquecidas.
 Mas, entre tudo o que vivi nesses anos, existe algo que tornou essa trajetória ainda mais especial: foi no CPPS do IFFar que conheci alguém que mudou a minha vida. Hoje, completamos 3 anos de namoro, e olhar para trás me faz perceber o quanto esse lugar foi importante não apenas para minha formação, mas também para a minha história de amor.
-
-O IFFar foi muito mais do que uma instituição de ensino. Foi onde cresci, amadureci, conheci pessoas incríveis e vivi momentos que ficarão guardados para sempre no meu coração.
-
-Agora, ao encerrar esse capítulo, levo comigo muito mais do que lembranças de aulas e corredores. Levo amizades, experiências, histórias e um amor que começou aqui e que espero continuar construindo por muitos e muitos anos.
-
-Alguns ciclos se encerram, mas aquilo que realmente importa continua com a gente
-
-Obrigado, IFFar, por tudo que me proporcionou. Por cada momento, cada aprendizado e por ter sido o cenário de três anos de uma história que jamais quero esquecer.
-
+O IFFar foi muito mais do que uma instituição de ensino. Foi onde cresci, amadureci, conheci pessoas incríveis e vivi momentos que ficarão guardados para sempre no meu coração. Agora, ao encerrar esse capítulo, levo comigo muito mais do que lembranças de aulas e corredores. Levo amizades, experiências, histórias e um amor que começou aqui e que espero continuar construindo por muitos e muitos anos.
+Alguns ciclos se encerram, mas aquilo que realmente importa continua com a gente Obrigado, IFFar, por tudo que me proporcionou. Por cada momento, cada aprendizado e por ter sido o cenário de três anos de uma história que jamais quero esquecer.
 O fim de uma etapa, o começo de novos caminhos e a certeza de que algumas lembranças serão eternas...
-
-
 `,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:pietro.55065@aluno.iffar.edu.br" }
