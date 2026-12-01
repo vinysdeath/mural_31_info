@@ -237,15 +237,15 @@ Instagram: @heitorstreck.`,
     id: "isabelle-marques",
     nome: "Isabelle Marques dos Santos",
     apelido: "Isabelle",
-    cor: "#F8E45E",
-    frase: "Só se vem bem com o coração, o essencial é invisível aos olhos...",
-    foto:["img/isabelle/Isabelle1.jpeg", "img/isabelle/Isabelle2.jpg", "img/isabelle/isabelle3.jpeg", "img/isabelle/isabelle4.jpeg", "img/isabelle/isabelle5.jpg"],
-    legendas: ["Foto de perfil", "Aonde tudo aconteceu.", "Almoço simples no IFFAR", "Basquete feminino - IFFAR 2026","Viagem para a UFSM 2026"],  // 1 legenda por foto
-    texto: `Sem texto.
+    cor: "#dd955bff",
+    frase: "Frase de exemplo.",
+    foto:["img/isabela/Isabelle1.jpeg", "img/isabela/Isabelle2.jpg", "img/isabela/isabelle3.jpeg", "img/isabela/isabelle4.jpeg", "img/isabela/isabelle5.jpg"],
+    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:isabelle.06014@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
       { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
