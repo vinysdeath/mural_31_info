@@ -163,9 +163,9 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     frase: "O tempo passa mas naqueles pequenos momentos éramos infinitos.",
     fotos: ["img/borges/borges1.jpg", "img/borges/borges2.jpg", "img/borges/borges3.jpg", "img/borges/borges4.jpg", "img/borges/borges5.jpg"],
     legendas: ["GUSTAVO BORGES RIBEIRO", "Os 8 guerreiros da R3 que ajudaram na conquista do PENTA da melhor equipe do IFFAR", "Os melhores amigos são os que fazemos pelo caminho", "Os melhores grupos surgem do nada, no fim do ensino médio.", "A primeira e única festa de Halloween do IFFAR"],  // 1 legenda por foto
-    texto: `Não tem.
+    texto: `Levo do IFF um aprendizado e evolução enorme, tanto acadêmica quanto como pessoa. Mas pra além de tudo isso, o que pra mim particularmente acaba sendo o mais importante, saio do IFFAR com inúmeras memórias e histórias que pra sempre levarei comigo. Apesar das dificuldades naturais, o que fica sempre são os bons momentos, por isso no final de tudo valeu muito a pena ser um estudante da federal..
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/gustavobgrb" }
@@ -291,8 +291,8 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     apelido: "Pinto",
     cor: "#001969",
     frase: "Os três anos mais absurdos da minha vida.",
-    fotos: ["img/pint0/p1nto.jpg", "img/pint0/p2nto.jpg", "img/p3nto/p3nto.jpg", "img/pint0/p4nto.jpg", "img/pint0/p5nto.jpg"],
-    legendas: ["", "", "", "", ""],  // 1 legenda por foto
+    fotos: ["img/pint0/p1nto.jpg", "img/pint0/p2nto.jpg", "img/pint0/p3nto.jpg", "img/pint0/p4nto.jpg", "img/pint0/p5nto.jpg"],
+    legendas: [".", ".", ".", ".", "."],  // 1 legenda por foto
     texto: `Três anos parecem pouco tempo quando colocados no papel, mas, quando olho para trás, tenho a impressão de que vivi muito mais do que consigo organizar em palavras. Foram anos de encontros, despedidas, descobertas, conquistas e histórias que, de alguma forma, acabaram se tornando parte de mim. Houve momentos em que a escola foi muito mais do que um lugar para estudar: foi palco de experiências que jamais imaginei viver.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
