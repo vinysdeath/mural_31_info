@@ -459,8 +459,8 @@ e quando voltar, eu tô logo aqui`,
     apelido: "Rilary",
     cor: "#4d86eeff",
     frase: "Eu nunca perco, é tudo troca, eu sempre deixo, o que é meu volta BK.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    fotos: ["img/rilary.jpg", "", "", "", ""],
+    legendas: ["Foto de perfil", "", "", "", ""],  // 1 legenda por foto
     texto: `Ao lugar que me ensinou a sonhar bem mas alto.
 
 `,
@@ -518,8 +518,8 @@ e quando voltar, eu tô logo aqui`,
     apelido: "Vitinho",
     cor: "#3A6332",
     frase: "Não foi apenas sobre chegar ao final, mas sobre tudo o que nos tornamos durante o caminho.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    fotos: ["img/vitin/vitin1.jpg", "img/vitina/vitin2.jpg", "img/vitina/vitin3.jpg", "img/vitina/vitin4.jpg", "img/vitina/vitin5.jpg"],
+    legendas: ["Foto de perfil", "", "", "", ""],  // 1 legenda por foto
     texto: `<h3>Quem sou eu</h3>
 
   Entre brincadeiras, conversas e momentos inesperados, sou alguém que procura aproveitar a vida, valorizar as amizades e aprender com cada experiência.
