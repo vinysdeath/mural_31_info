@@ -157,7 +157,7 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     apelido: "Borges",
     cor: "#8b0000",
     frase: "O tempo passa, mas, naqueles pequenos momentos, éramos infinitos..",
-    fotos: ["img/borges/borges1", "img/borges/borges2", "img/borges/borges3", "img/borges/borges4", "img/borges/borges5"],
+    fotos: ["", "", "", "", ""],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Sem texto.
 
