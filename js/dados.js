@@ -70,6 +70,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/bernardo-mach/bernardo.jpg", "", "", "", ""],
     legendas: ["Gato", "", "", "", ""],  // 1 legenda por foto
     texto: `Sem texto.`,
+   
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:bernardo.37029@aluno.iffar.edu.br" }
     ]
@@ -84,6 +85,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/eduarda/eduarda1.jpeg", "img/eduarda/eduarda2.jpg", "img/eduarda/eduarda3.jpeg", "img/eduarda/eduarda4.jpeg", "img/eduarda/eduarda5.jpg"],
     legendas: ["", "", "", "", ""],// 1 legenda por foto
     texto: Levo do IFFar muito mais do que aprendizados. Levo amizades, lembranças, momentos especiais e pessoas que fizeram parte de uma das fases mais marcantes da minha vida. Sou grata por cada experiência, cada risada e por tudo que vivi aqui.`,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:eduarda.86006@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/eduarda_dschonwald"}
@@ -100,6 +102,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/eduardo-quadros/quadrosball.jpg", "img/eduardo-quadros/q2.jpg", "img/eduardo-quadros/q3.jpg", "img/eduardo-quadros/q4.jpg", "img/eduardo-quadros/q5.jpg"],
     legendas: ["", "", "", "", ""],  // 1 legenda por foto
     texto: `É os guri do Grêmio`,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
   { rotulo: "E-mail", link: "mailto:eduardo.47086@aluno.iffar.edu.br" },
   { rotulo: "Instagram", link: "https://instagram.com/quadros7_" }
@@ -127,6 +130,7 @@ Ao chegar ao fim dessa etapa, percebo que o IFFar representou muito mais do que 
 Ainda não sei exatamente o que me espera daqui para frente, mas hoje tenho uma perspectiva muito diferente daquela que tinha quando entrei aqui. Levo comigo os aprendizados, as lembranças, as mudanças e, principalmente, a descoberta de uma área na qual gostaria de construir minha carreira. Talvez nem tudo tenha acontecido como eu imaginava, mas acredito que cada fase teve sua importância na construção de quem sou hoje.
 
 Não deixe que lhe façam pensar que você não é capaz de fazer algo porque essa pessoa não consegue fazer.`,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:emanuelly.99018@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/preguica_em" },
@@ -145,6 +149,7 @@ Não deixe que lhe façam pensar que você não é capaz de fazer algo porque es
     texto: `A aura é tanta que o Wi-Fi conecta sozinho.
 
 Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. Neymar é inspiração, o Ohio é destino e a aura é patrimônio. Enquanto uns buscam sucesso, outros buscam o hexa. O pai tá on, o juízo tá off e o entretenimento nunca acaba. `,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:gabriel.81060@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/gabriel_hamerski" }
@@ -160,8 +165,8 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     fotos: ["", "", "", "", ""],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Sem texto.
-
 `,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:gustavo.26000@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/gustavobgrb" }
@@ -253,6 +258,7 @@ Instagram: @heitorstreck.`,
     fotos: ["img/jose/jose1.jpg", "img/jose/jose2.jpg", "img/jose/jose3.jpg", "img/jose/jose4.jpg", "img/jose/jose5.jpg"],
     legendas: ["Foto de perfil", "Cardiais", "Os d vdd", "Só os auras", "Dream team"],  // 1 legenda por foto
     texto: `Agradeço a todos que fizeram parte dessa etapa, espero que apesar dos rumos diferentes, nunca esqueçamos do que vivemos aqui. As pessoas vão, mas as memórias ficam.`,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:jose.55050@aluno.iffar.edu.br" },
 
@@ -436,6 +442,7 @@ que a vida lá fora espera por ti.
 Fecha a janela, segue teu balanço,
 
 e quando voltar, eu tô logo aqui`,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailtorafael.25019@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/rafael.sz24" }
@@ -453,6 +460,7 @@ e quando voltar, eu tô logo aqui`,
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:rilary.82080@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -494,6 +502,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
 
     "Minh'anima", um poema por Vinícius. Arte para quem precisa sentir, vindo de quem precisa escrever.
     `,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:vinchains@proton.me" },
       { rotulo: "Instagram", link: "https://instagram.com/vinysdeath" },
@@ -512,6 +521,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:vitor.15000@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -530,6 +540,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     texto: `Os três anos no IFFAR passaram muito rápido,  aprendi muito durante esses anos, agradeço aos professores por toda essa dedicação ao longo desta jornada!.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:vitoria.73030@aluno.iffar.edu.br" }
     ]
@@ -544,6 +555,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/yasmin-balefo/perfil.jpg", "img/yasmin-balefo/formatura1.jpg", "img/yasmin-balefo/formatura2.jpg", "img/yasmin-balefo/r3.jpg", "img/yasmin-balefo/ultimodia.jpg"],
     legendas: ["Foto de perfil", "Formatura 1", "Formatura 2", "Vitória da R3", "Último dia!"],  // 1 legenda por foto
     texto: `O IFF foi a oportunidade de viver experiências que vão muito além da sala de aula. Foram aprendizados, amizades, projetos, conquistas, sonhos e muito amadurecimento. Sou grata por todas as oportunidades que tive dentro dessa instituição e por cada professor incrível que contribuiu não apenas para o nosso conhecimento, mas também para a nossa formação como pessoas. Saio daqui levando muito mais do que conhecimento: levo histórias, pessoas, experiências e aprendizados que farão parte de quem sou daqui para frente.`,
+    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:yasmin.65080@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/itsyassx_" },
