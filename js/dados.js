@@ -237,9 +237,9 @@ Instagram: @heitorstreck.`,
     id: "isabelle-marques",
     nome: "Isabelle Marques dos Santos",
     apelido: "Isabelle",
-    cor: "#dd955bff",
-    frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
+    cor: "#F8E45E",
+    frase: "Só se vem bem com o coração, o essencial é invisível aos olhos...",
+    fotos: ["img/isabelle/isabelle1.jpeg", "img/isabelle/isabelle2.jpg", "img/isabelle/isabelle3.jpeg", "img/isabelle/isabelle4.jpeg", "img/isabelle/isabelle5.jpg"],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
