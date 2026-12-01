@@ -291,7 +291,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     apelido: "Pinto",
     cor: "#001969",
     frase: "Os três anos mais absurdos da minha vida.",
-    fotos: ["img/pint0/p1nto.jpg", "img/pint0/p2nto.jpg", "img/pint0/p3nto.jpg", "img/pint0/p4nto.jpg", "img/pint0/p5nto.jpg"],
+    fotos: ["img/p1nt0/p1nto.jpg", "img/p2nt0/p1nto.jpg", "img/p3nt0/p1nto.jpg", "img/p4nt0/p1nto.jpg", "img/pint0/p5nto.jpg"],
     legendas: ["", "", "", "", ""],  // 1 legenda por foto
     texto: `Três anos parecem pouco tempo quando colocados no papel, mas, quando olho para trás, tenho a impressão de que vivi muito mais do que consigo organizar em palavras. Foram anos de encontros, despedidas, descobertas, conquistas e histórias que, de alguma forma, acabaram se tornando parte de mim. Houve momentos em que a escola foi muito mais do que um lugar para estudar: foi palco de experiências que jamais imaginei viver.
 
