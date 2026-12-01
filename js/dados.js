@@ -307,13 +307,13 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "kauan-ramos",
     nome: "Kauan Ramos Figueira",
     apelido: "Kauazão",
-    cor: "#b80e0eff",
-    frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    cor: "#CD0000",
+    frase: "É a gurizadinha do mal.",
+    fotos: ["img/Kauan-ramos/ramos1.JPEG", "img/Kauan-ramos/ramos2.JPEG", "img/Kauan-ramos/ramos3.JPEG", "img/Kauan-ramos/ramos4.JPEG", "img/Kauan-ramos/ramos5.JPEG"],
+    legendas: ["Viajem do Descubra", "Gurizes da PPI", "Coelho", "Os piá", "Cachorro"],  // 1 legenda por foto
+    texto: `E chegou ao fim o terceiro ano. Foram muitas aulas, provas, trabalhos, conversas e momentos que fizeram parte desses últimos anos. Depois de tudo que passamos, cada um agora vai seguir seu caminho. É estranho pensar que uma rotina que fez parte da nossa vida por tanto tempo agora está chegando ao fim..
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
