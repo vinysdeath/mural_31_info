@@ -114,7 +114,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "emanuelly-santos",
     nome: "Emanuelly da Rosa dos Santos",
     apelido: "Emanuelly",
-    cor: "#B29CDB",
+    cor: "#c7d4bf",
     frase: "A maior de todas as perdas é a perda de tempo.",
     fotos: ["img/emanuelly-santos/perfil.png", "img/emanuelly-santos/cpps.png", "img/emanuelly-santos/monitora.png", "img/emanuelly-santos/mulheresnati.png", "img/emanuelly-santos/parti.png"],
     legendas: ["Foto de formatura", "Estudando no CPPS", "Monitora do CPPS", "Mulheres Na T.I", "Coisas que fiz"],  // 1 legenda por foto
@@ -291,7 +291,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     apelido: "Pinto",
     cor: "#001969",
     frase: "Os três anos mais absurdos da minha vida.",
-    fotos: ["img/pint0/p1nto.jpg", "img/pint0/p2nto.jpg", "img/pint0/p3nto.jpg", "img/pint0/p4nto.jpg", "img/pint0/p5nto.jpg"],
+    fotos: ["img/pint0/p1nto.jpg", "img/pint0/p2nto.jpg", "img/pint0/p3nto.jpg" , "img/pint0/p4nto.jpg", "img/pint0/p5nto.jpg"],
     legendas: [".", ".", ".", ".", "."],  // 1 legenda por foto
     texto: `Três anos parecem pouco tempo quando colocados no papel, mas, quando olho para trás, tenho a impressão de que vivi muito mais do que consigo organizar em palavras. Foram anos de encontros, despedidas, descobertas, conquistas e histórias que, de alguma forma, acabaram se tornando parte de mim. Houve momentos em que a escola foi muito mais do que um lugar para estudar: foi palco de experiências que jamais imaginei viver.
 
@@ -314,9 +314,9 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     texto: `E chegou ao fim o terceiro ano. Foram muitas aulas, provas, trabalhos, conversas e momentos que fizeram parte desses últimos anos. Depois de tudo que passamos, cada um agora vai seguir seu caminho. É estranho pensar que uma rotina que fez parte da nossa vida por tanto tempo agora está chegando ao fim...`,
    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:kauan.2023303390@aluno.iffar.edu.br" },
+      { rotulo: "Instagram", link: "https://instagram.com/Kauan_ramos33" }
+      
     ]
   },
   /* LAURA DA ROSA MOREIRA */
@@ -458,16 +458,16 @@ e quando voltar, eu tô logo aqui`,
     nome: "Rilary Ribeiro Lucero",
     apelido: "Rilary",
     cor: "#4d86eeff",
-    frase: "Frase de exemplo.",
+    frase: "Eu nunca perco, é tudo troca, eu sempre deixo, o que é meu volta BK.",
     fotos: ["", "", "", "", ""],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    texto: `Ao lugar que me ensinou a sonhar bem mas alto.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:rilaryribeirolucero@gmail.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/rilary.lucero" }
+      
     ]
   },
   /* VINÍCIUS AGUIAR DE BARROS */
@@ -516,17 +516,26 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "vitor-eduardo",
     nome: "Vitor Eduardo Aquino Balhefo",
     apelido: "Vitinho",
-    cor: "#14ad59ff",
-    frase: "Frase de exemplo.",
+    cor: "#3A6332",
+    frase: "Não foi apenas sobre chegar ao final, mas sobre tudo o que nos tornamos durante o caminho.",
     fotos: ["", "", "", "", ""],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    texto: `<h3>Quem sou eu</h3>
+
+  Entre brincadeiras, conversas e momentos inesperados, sou alguém que procura aproveitar a vida, valorizar as amizades e aprender com cada experiência.
+
+  <h3>Minhas lembranças</h3>
+
+  Entre os momentos mais marcantes que vivi no IFFar, estão as amizades que construí e as pessoas especiais que conheci ao longo dessa caminhada. Foi também aqui que comecei a namorar e vivi experiências que levarei comigo para sempre. Mais do que conhecimentos e aprendizados, levo lembranças, histórias e pessoas que fizeram esses três anos valerem a pena.
+
+<h3>Uma mensagem para a turma</h3>
+
+Nem todos continuarão presentes no nosso dia a dia, mas todos terão um lugar nessa lembrança. Obrigado por fazerem parte de uma fase que, mesmo chegando ao fim, continuará viva nas nossas histórias. O tempo pode nos afastar, mas não apaga aquilo que vivemos.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:vitor.15000@aluno.iffar.edu.br" },
+      
     ]
   },
   /* VITÓRIA CARVALHO BONATO */
@@ -543,7 +552,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "vitoria.73030@aluno.iffar.edu.br" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+   
     ]
   },
   /* YASMIN MARTINS BALEFO */
