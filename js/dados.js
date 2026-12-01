@@ -81,11 +81,11 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "eduarda-schonwald",
     nome: "Eduarda da Silva Schonwald",
     apelido: "Eduarda",
-    cor: "#fde90f",
-    frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
+    cor: "#f99aaa",
+    frase: "Vamo dalhê, pra não toma-lhê.",
+    fotos: ["img/eduarda/eduarda1.jpeg", "img/eduarda/eduarda2.jpg", "img/eduarda/eduarda3.jpeg", "img/eduarda/eduarda4.jpeg", "img/eduarda/eduarda5.jpeg"],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    texto: `Levo do IFFar muito mais do que aprendizados. Levo amizades, lembranças, momentos especiais e pessoas que fizeram parte de uma das fases mais marcantes da minha vida. Sou grata por cada experiência, cada risada e por tudo que vivi aqui.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
