@@ -160,15 +160,15 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     nome: "Gustavo Borges Ribeiro",
     apelido: "Borges",
     cor: "#cd1313",
-    frase: "Frase de exemplo.",
-    fotos: ["img/borges/borges1", "img/borges/borges2", "img/borges/borges3", "img/borges/borges4", "img/borges/borges5"],
+    frase: "O tempo passa mas naqueles pequenos momentos éramos infinitos.",
+    fotos: ["img/borges/borges1.jpg", "img/borges/borges2.jpg", "img/borges/borges3.jpg", "img/borges/borges4.jpg", "img/borges/borges5.jpg"],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    texto: `Não tem.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "Instagram", link: "https://instagram.com/gustavobgrb" },
       { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
