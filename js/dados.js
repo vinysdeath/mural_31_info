@@ -239,7 +239,7 @@ Instagram: @heitorstreck.`,
     apelido: "Isabelle",
     cor: "#dd955bff",
     frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
+    foto:["img/isabela/Isabelle1.jpeg", "img/isabela/Isabelle2.jpg", "img/isabela/isabelle3.jpeg", "img/isabela/isabelle4.jpeg", "img/isabela/isabelle5.jpg"],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
