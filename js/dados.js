@@ -390,17 +390,25 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "pietro-escobar",
     nome: "Pietro Escobar da Silva",
     apelido: "Pietro",
-    cor: "#12df12ff",
-    frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
-    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+    cor: "#D7004 ",
+    frase: "Algumas despedidas encerram capítulos, mas não apagam histórias.",
+    fotos: ["img/pietro/pietro1.jpeg", "img/pietro/pietro2.jpeg", "img/pietro/pietro3.jpg", "img/pietro/pietro4.jpeg", "img/pietro/pietro5.jpeg"],
+    legendas: ["Foto de perfil", "O início de tudo",", "A PPI mais engraçada que participei", "Um dia qualquer de JEIF", "O último dia de aula com meu amor que conheci no IFFAR"],  // 1 legenda por foto
+    texto: `Chegou o momento de me despedir de uma das fases mais marcantes da minha vida: o IFFar.
+    Foram momentos de aprendizado, desafios, amizades, competições e histórias que levarei comigo para sempre. Os JEIF, os JERGS e as gincanas fizeram parte dessa caminhada, proporcionando risadas, emoções, conquistas e lembranças que jamais serão esquecidas.
+Mas, entre tudo o que vivi nesses anos, existe algo que tornou essa trajetória ainda mais especial: foi no CPPS do IFFar que conheci alguém que mudou a minha vida. Hoje, completamos 3 anos de namoro, e olhar para trás me faz perceber o quanto esse lugar foi importante não apenas para minha formação, mas também para a minha história de amor.
+O IFFar foi muito mais do que uma instituição de ensino. Foi onde cresci, amadureci, conheci pessoas incríveis e vivi momentos que ficarão guardados para sempre no meu coração.
+Agora, ao encerrar esse capítulo, levo comigo muito mais do que lembranças de aulas e corredores. Levo amizades, experiências, histórias e um amor que começou aqui e que espero continuar construindo por muitos e muitos anos.
+
+Alguns ciclos se encerram, mas aquilo que realmente importa continua com a gente
+
+Obrigado, IFFar, por tudo que me proporcionou. Por cada momento, cada aprendizado e por ter sido o cenário de três anos de uma história que jamais quero esquecer.
+
+O fim de uma etapa, o começo de novos caminhos e a certeza de que algumas lembranças serão eternas
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
-      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
-      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+      { rotulo: "E-mail", link: "mailto:pietro.55065@aluno.iffar.edu.br" }
     ]
   },
   /* RAFAEL DE MATTOS CARVALHO */
