@@ -69,10 +69,11 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     frase: "absolute cineme.",
     fotos: ["img/bernardo-mach/bernardo.jpg", "", "", "", ""],
     legendas: ["Gato", "", "", "", ""],  // 1 legenda por foto
-    texto: `Sem texto.`,
-   
+    texto: ``,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:bernardo.37029@aluno.iffar.edu.br" }
+      { rotulo: "E-mail", link: "machbernardo@gmail.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* EDUARDA DA SILVA SCHONWALD */
@@ -80,16 +81,17 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "eduarda-schonwald",
     nome: "Eduarda da Silva Schonwald",
     apelido: "Eduarda",
-    cor: "#FF92C6",
-    frase: "Vamo dalhê, pra não toma-lhê.",
-    fotos: ["img/eduarda/eduarda1.jpeg", "img/eduarda/eduarda2.jpg", "img/eduarda/eduarda3.jpeg", "img/eduarda/eduarda4.jpeg", "img/eduarda/eduarda5.jpg"],
-    legendas: ["", "", "", "", ""],// 1 legenda por foto
-    texto: Levo do IFFar muito mais do que aprendizados. Levo amizades, lembranças, momentos especiais e pessoas que fizeram parte de uma das fases mais marcantes da minha vida. Sou grata por cada experiência, cada risada e por tudo que vivi aqui.`,
-    
+    cor: "#fde90f",
+    frase: "Frase de exemplo.",
+    fotos: ["", "", "", "", ""],
+    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:eduarda.86006@aluno.iffar.edu.br" },
-      { rotulo: "Instagram", link: "https://instagram.com/eduarda_dschonwald"}
-  
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* EDUARDO DE QUADROS */
@@ -102,10 +104,8 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/eduardo-quadros/quadrosball.jpg", "img/eduardo-quadros/q2.jpg", "img/eduardo-quadros/q3.jpg", "img/eduardo-quadros/q4.jpg", "img/eduardo-quadros/q5.jpg"],
     legendas: ["", "", "", "", ""],  // 1 legenda por foto
     texto: `É os guri do Grêmio`,
-    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-  { rotulo: "E-mail", link: "mailto:eduardo.47086@aluno.iffar.edu.br" },
-  { rotulo: "Instagram", link: "https://instagram.com/quadros7_" }
+      { rotulo: "Instagram", link: "https://instagram.com/quadros7_" }
     ]
   },
   /* EMANUELLY DA ROSA DOS SANTOS */
@@ -113,7 +113,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     id: "emanuelly-santos",
     nome: "Emanuelly da Rosa dos Santos",
     apelido: "Emanuelly",
-    cor: "#b0f2c2",
+    cor: "#B29CDB",
     frase: "A maior de todas as perdas é a perda de tempo.",
     fotos: ["img/emanuelly-santos/perfil.png", "img/emanuelly-santos/cpps.png", "img/emanuelly-santos/monitora.png", "img/emanuelly-santos/mulheresnati.png", "img/emanuelly-santos/parti.png"],
     legendas: ["Foto de formatura", "Estudando no CPPS", "Monitora do CPPS", "Mulheres Na T.I", "Coisas que fiz"],  // 1 legenda por foto
@@ -130,7 +130,6 @@ Ao chegar ao fim dessa etapa, percebo que o IFFar representou muito mais do que 
 Ainda não sei exatamente o que me espera daqui para frente, mas hoje tenho uma perspectiva muito diferente daquela que tinha quando entrei aqui. Levo comigo os aprendizados, as lembranças, as mudanças e, principalmente, a descoberta de uma área na qual gostaria de construir minha carreira. Talvez nem tudo tenha acontecido como eu imaginava, mas acredito que cada fase teve sua importância na construção de quem sou hoje.
 
 Não deixe que lhe façam pensar que você não é capaz de fazer algo porque essa pessoa não consegue fazer.`,
-
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:emanuelly.99018@aluno.iffar.edu.br" },
       { rotulo: "Instagram", link: "https://instagram.com/preguica_em" },
@@ -149,9 +148,8 @@ Não deixe que lhe façam pensar que você não é capaz de fazer algo porque es
     texto: `A aura é tanta que o Wi-Fi conecta sozinho.
 
 Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. Neymar é inspiração, o Ohio é destino e a aura é patrimônio. Enquanto uns buscam sucesso, outros buscam o hexa. O pai tá on, o juízo tá off e o entretenimento nunca acaba. `,
-
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:gabriel.81060@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:intyunty321@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/gabriel_hamerski" }
     ]
   },
@@ -160,20 +158,19 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     id: "gustavo-borges",
     nome: "Gustavo Borges Ribeiro",
     apelido: "Borges",
-    cor: "#8b0000",
-    frase: "O tempo passa, mas, naqueles pequenos momentos, éramos infinitos..",
+    cor: "#cd1313",
+    frase: "Frase de exemplo.",
     fotos: ["", "", "", "", ""],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Sem texto.
-`,
+    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:gustavo.26000@aluno.iffar.edu.br" },
-      { rotulo: "Instagram", link: "https://instagram.com/gustavobgrb" }
-   
-         ]
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
+    ]
   },
-  
   /* GUSTAVO GAMARRA FAGUNDES */
   {
     id: "gustavo-gamarra",
@@ -193,9 +190,11 @@ Não deixe emoções, sentimentos pessoais e nem pessoas de fora estragarem quem
 
 Se a vida fosse um jogo de vídeo game, você desistiria no primeiro Boss? Ou iria descobrir uma forma de ganhar dele?.
 
-`,
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:gustavo.14050@aluno.iffar.edu.br" }
+      { rotulo: "E-mail", link: "gustavo.14050@aluno.iffar.edu.br" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
 
@@ -238,14 +237,17 @@ Instagram: @heitorstreck.`,
     id: "isabelle-marques",
     nome: "Isabelle Marques dos Santos",
     apelido: "Isabelle",
-    cor: "#F8E45E",
-    frase: "Só se vem bem com o coração, o essencial é invisível aos olhos..",
-    fotos: ["img/isabelle/isabelle1.jpeg", "img/isabelle/isabelle2.jpg", "img/isabelle/isabelle3.jpeg", "img/isabelle/isabelle4.jpeg", "img/isabelle/isabelle5.jpg"],
-    legendas: ["Formatura", "Aonde tudo aconteceu..", "Almoço simples no iff", "Basquete feminino - iffar 2026", "Viagem para a ufsm 2026"],  // 1 legenda por foto
-    texto: `Sem texto.
-`,
+    cor: "#dd955bff",
+    frase: "Frase de exemplo.",
+    fotos: ["", "", "", "", ""],
+    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
+
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:isabelle.06014@aluno.iffar.edu.br" }
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* JOSÉ MURIEL FAGUNDES BOEIRA */
@@ -258,10 +260,10 @@ Instagram: @heitorstreck.`,
     fotos: ["img/jose/jose1.jpg", "img/jose/jose2.jpg", "img/jose/jose3.jpg", "img/jose/jose4.jpg", "img/jose/jose5.jpg"],
     legendas: ["Foto de perfil", "Cardiais", "Os d vdd", "Só os auras", "Dream team"],  // 1 legenda por foto
     texto: `Agradeço a todos que fizeram parte dessa etapa, espero que apesar dos rumos diferentes, nunca esqueçamos do que vivemos aqui. As pessoas vão, mas as memórias ficam.`,
-    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:jose.55050@aluno.iffar.edu.br" },
-
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* JÚLIA DA SILVA ANTUNES */
@@ -275,9 +277,9 @@ Instagram: @heitorstreck.`,
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
-`,
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:julia.45008@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
       { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
@@ -288,15 +290,16 @@ Instagram: @heitorstreck.`,
     nome: "Kauã Pinto Medeiros",
     apelido: "Pinto",
     cor: "#c93636ff",
-    frase: "Os três anos mais absurdos da minha vida.",
+    frase: "Frase de exemplo.",
     fotos: ["", "", "", "", ""],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
-    texto: `Três anos parecem pouco tempo quando colocados no papel, mas, quando olho para trás, tenho a impressão de que vivi muito mais do que consigo organizar em palavras. Foram anos de encontros, despedidas, descobertas, conquistas e histórias que, de alguma forma, acabaram se tornando parte de mim. Houve momentos em que a escola foi muito mais do que um lugar para estudar: foi palco de experiências que jamais imaginei viver.
+    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
-`,
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:kaua.23044@aluno.iffar.edu.br" },
-      { rotulo: "Instagram", link: "https://instagram.com/Kauamdros_" }
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* KAUAN RAMOS FIGUEIRA */
@@ -304,14 +307,16 @@ Instagram: @heitorstreck.`,
     id: "kauan-ramos",
     nome: "Kauan Ramos Figueira",
     apelido: "Kauazão",
-    cor: "#E63946",
+    cor: "#CD0000",
     frase: "É a gurizadinha do mal.",
     fotos: ["img/kauan-ramos/ramos1.jpeg", "img/kauan-ramos/ramos2.jpeg", "img/kauan-ramos/ramos3.jpeg", "img/kauan-ramos/ramos4.jpeg", "img/kauan-ramos/ramos5.jpeg"],
-    legendas: ["Viagem do Descubra", "Gurizes da PPI", "Coelho", "Os piá", "Cachorro"],  // 1 legenda por foto
+    legendas: ["Viajem do Descubra", "Gurizes da PPI", "Coelho", "Os piá", "Cachorro"],  // 1 legenda por foto
     texto: `E chegou ao fim o terceiro ano. Foram muitas aulas, provas, trabalhos, conversas e momentos que fizeram parte desses últimos anos. Depois de tudo que passamos, cada um agora vai seguir seu caminho. É estranho pensar que uma rotina que fez parte da nossa vida por tanto tempo agora está chegando ao fim...`,
    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:kauan2023303390@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* LAURA DA ROSA MOREIRA */
@@ -337,10 +342,11 @@ A cada pessoa, lugar, encontro e memória que atravessou minha vida, deixo minha
 
 Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de alguém que tornou a minha vida mais bonita..
 
-`,
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:laura.30080@aluno.iffar.edu.br" },
-  
+      { rotulo: "E-mail", link: "lauradrmoreira@gmail.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* LUÍS FELIPE GRAICZIK DE MELO */
@@ -352,10 +358,13 @@ Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de algu�
     frase: "DALE GRÊMIO, É OS CARDIAIS.",
     fotos: ["img/luis-felipe/felipe1.JPG", "img/luis-felipe/felipe2.jpg", "img/luis-felipe/felipe3.jpg", "img/luis-felipe/felipe4.jpg", "img/luis-felipe/felipe5.jpg"],
     legendas: ["Foto de perfil", "Mept", "Feira de ciências", "Fotos para a Formatura", "JEIF"],  // 1 legenda por foto
-    texto: `Aqui é campeão da Mept, primeiro título de São Borja pela a Mostra de Foguetes, É OS CARDIAIS, 253 metros.`,
-   
+    texto: `Aqui é campeão da Mept, primeiro título de São Borja pela a Mostra de Foguetes, É OS CARDIAIS, 253 metros.
+
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:luis.00019@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "luis.00019@aluno.iffar.edu.br" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* LUÍS FERNANDO PEREIRA FLORES */
@@ -369,10 +378,11 @@ Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de algu�
     legendas: ["Foto de perfil", "Gincana do 3º ano", "Trote terceirão", "Trote times", "Formatura"],  // 1 legenda por foto
     texto: `Sem mensagem.
 
-`,
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:luis.94088@aluno.iffar.edu.br" },
-
+      { rotulo: "E-mail", link: "luisfernandopflores@gmail.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* PIETRO ESCOBAR DA SILVA */
@@ -380,30 +390,17 @@ Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de algu�
     id: "pietro-escobar",
     nome: "Pietro Escobar da Silva",
     apelido: "Pietro",
-    cor: "#D7004",
-    frase: "Algumas despedidas encerram capítulos, mas não apagam histórias.",
-    fotos: ["img/pietro/pietro1.jpeg", "img/pietro/pietro2.jpeg", "img/pietro/pietro3.jpg", "img/pietro/pietro4.jpeg", "img/pietro/pietro5.jpeg"],
-    legendas: ["Foto de perfil", "O início de tudo", "A ppi mais engraçada que participei", "Um dia qualquer de JEIF", "O último dia de aula com meu amor que conheci no iff"],  // 1 legenda por foto
-    texto: `Chegou o momento de me despedir de uma das fases mais marcantes da minha vida: o IFFar.
+    cor: "#12df12ff",
+    frase: "Frase de exemplo.",
+    fotos: ["", "", "", "", ""],
+    legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
+    texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
-Foram momentos de aprendizado, desafios, amizades, competições e histórias que levarei comigo para sempre. Os JEIF, os JERGS e as gincanas fizeram parte dessa caminhada, proporcionando risadas, emoções, conquistas e lembranças que jamais serão esquecidas.
-
-Mas, entre tudo o que vivi nesses anos, existe algo que tornou essa trajetória ainda mais especial: foi no CPPS do IFFar que conheci alguém que mudou a minha vida. Hoje, completamos 3 anos de namoro, e olhar para trás me faz perceber o quanto esse lugar foi importante não apenas para minha formação, mas também para a minha história de amor.
-
-O IFFar foi muito mais do que uma instituição de ensino. Foi onde cresci, amadureci, conheci pessoas incríveis e vivi momentos que ficarão guardados para sempre no meu coração.
-
-Agora, ao encerrar esse capítulo, levo comigo muito mais do que lembranças de aulas e corredores. Levo amizades, experiências, histórias e um amor que começou aqui e que espero continuar construindo por muitos e muitos anos.
-
-Alguns ciclos se encerram, mas aquilo que realmente importa continua com a gente
-
-Obrigado, IFFar, por tudo que me proporcionou. Por cada momento, cada aprendizado e por ter sido o cenário de três anos de uma história que jamais quero esquecer.
-
-O fim de uma etapa, o começo de novos caminhos e a certeza de que algumas lembranças serão eternas..`,
-
+Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:pietro.55065@aluno.iffar.edu.br
-" },
-
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
+      { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
   },
   /* RAFAEL DE MATTOS CARVALHO */
@@ -442,9 +439,8 @@ que a vida lá fora espera por ti.
 Fecha a janela, segue teu balanço,
 
 e quando voltar, eu tô logo aqui`,
-
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailtorafael.25019@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:demattosr76@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/rafael.sz24" }
     ]
   },
@@ -460,9 +456,8 @@ e quando voltar, eu tô logo aqui`,
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
-
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:rilary.82080@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
       { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
@@ -502,7 +497,6 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
 
     "Minh'anima", um poema por Vinícius. Arte para quem precisa sentir, vindo de quem precisa escrever.
     `,
-    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:vinchains@proton.me" },
       { rotulo: "Instagram", link: "https://instagram.com/vinysdeath" },
@@ -521,9 +515,8 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
-
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:vitor.15000@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
       { rotulo: "LinkedIn", link: "https://www.linkedin.com/in/seu-usuario" }
     ]
@@ -540,9 +533,9 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     texto: `Os três anos no IFFAR passaram muito rápido,  aprendi muito durante esses anos, agradeço aos professores por toda essa dedicação ao longo desta jornada!.
 
 Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
-
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:vitoria.73030@aluno.iffar.edu.br" }
+      { rotulo: "E-mail", link: "vitoria.73030@aluno.iffar.edu.br" },
+      { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
     ]
   },
   /* YASMIN MARTINS BALEFO */
@@ -555,9 +548,8 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     fotos: ["img/yasmin-balefo/perfil.jpg", "img/yasmin-balefo/formatura1.jpg", "img/yasmin-balefo/formatura2.jpg", "img/yasmin-balefo/r3.jpg", "img/yasmin-balefo/ultimodia.jpg"],
     legendas: ["Foto de perfil", "Formatura 1", "Formatura 2", "Vitória da R3", "Último dia!"],  // 1 legenda por foto
     texto: `O IFF foi a oportunidade de viver experiências que vão muito além da sala de aula. Foram aprendizados, amizades, projetos, conquistas, sonhos e muito amadurecimento. Sou grata por todas as oportunidades que tive dentro dessa instituição e por cada professor incrível que contribuiu não apenas para o nosso conhecimento, mas também para a nossa formação como pessoas. Saio daqui levando muito mais do que conhecimento: levo histórias, pessoas, experiências e aprendizados que farão parte de quem sou daqui para frente.`,
-    
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
-      { rotulo: "E-mail", link: "mailto:yasmin.65080@aluno.iffar.edu.br" },
+      { rotulo: "E-mail", link: "mailto:yasminmartinsmb@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/itsyassx_" },
     ]
   }
