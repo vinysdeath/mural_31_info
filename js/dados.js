@@ -161,7 +161,7 @@ Entre Tralalero Tralala, 67 e muito brainrot, a sanidade já ficou para trás. N
     apelido: "Borges",
     cor: "#cd1313",
     frase: "Frase de exemplo.",
-    fotos: ["", "", "", "", ""],
+    fotos: ["img/borges/borges1", "img/borges/borges2", "img/borges/borges3", "img/borges/borges4", "img/borges/borges5"],
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
@@ -393,7 +393,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     cor: "#D7004 ",
     frase: "Algumas despedidas encerram capítulos, mas não apagam histórias.",
     fotos: ["img/pietro/pietro1.jpeg", "img/pietro/pietro2.jpeg", "img/pietro/pietro3.jpg", "img/pietro/pietro4.jpeg", "img/pietro/pietro5.jpeg"],
-    legendas: ["Foto de perfil", "O início de tudo",", "A PPI mais engraçada que participei", "Um dia qualquer de JEIF", "O último dia de aula com meu amor que conheci no IFFAR"],  // 1 legenda por foto
+    legendas: ["Foto de perfil", "O início de tudo", "A PPI mais engraçada que participei", "Um dia qualquer de JEIF", "O último dia de aula com meu amor que conheci no IFFAR"],  // 1 legenda por foto
     texto: `Chegou o momento de me despedir de uma das fases mais marcantes da minha vida: o IFFar.
     Foram momentos de aprendizado, desafios, amizades, competições e histórias que levarei comigo para sempre. Os JEIF, os JERGS e as gincanas fizeram parte dessa caminhada, proporcionando risadas, emoções, conquistas e lembranças que jamais serão esquecidas.
 Mas, entre tudo o que vivi nesses anos, existe algo que tornou essa trajetória ainda mais especial: foi no CPPS do IFFar que conheci alguém que mudou a minha vida. Hoje, completamos 3 anos de namoro, e olhar para trás me faz perceber o quanto esse lugar foi importante não apenas para minha formação, mas também para a minha história de amor.
