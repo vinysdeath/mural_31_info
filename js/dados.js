@@ -81,7 +81,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     apelido: "Eduarda",
     cor: "#FF92C6",
     frase: "Vamo dalhê, pra não toma-lhê.",
-    fotos: ["img/eduarda/eduarda1", "img/eduarda/eduarda2", "img/eduarda/eduarda3", "img/eduarda/eduarda4", "img/eduarda/eduarda5"],
+    fotos: ["img/eduarda/eduarda1.jpeg", "img/eduarda/eduarda2.jpg", "img/eduarda/eduarda3.jpeg", "img/eduarda/eduarda4.jpeg", "img/eduarda/eduarda5.jpg"],
     legendas: ["", "", "", "", ""],// 1 legenda por foto
     texto: Levo do IFFar muito mais do que aprendizados. Levo amizades, lembranças, momentos especiais e pessoas que fizeram parte de uma das fases mais marcantes da minha vida. Sou grata por cada experiência, cada risada e por tudo que vivi aqui.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
@@ -235,7 +235,7 @@ Instagram: @heitorstreck.`,
     apelido: "Isabelle",
     cor: "#F8E45E",
     frase: "Só se vem bem com o coração, o essencial é invisível aos olhos..",
-    fotos: ["img/isabelle/isabelle1", "img/isabelle/isabelle2", "img/isabelle/isabelle3", "img/isabelle/isabelle4", "img/isabelle/isabelle5"],
+    fotos: ["img/isabelle/isabelle1.jpeg", "img/isabelle/isabelle2.jpg", "img/isabelle/isabelle3.jpeg", "img/isabelle/isabelle4.jpeg", "img/isabelle/isabelle5.jpg"],
     legendas: ["Formatura", "Aonde tudo aconteceu..", "Almoço simples no iff", "Basquete feminino - iffar 2026", "Viagem para a ufsm 2026"],  // 1 legenda por foto
     texto: `Sem texto.
 `,
@@ -298,7 +298,7 @@ Instagram: @heitorstreck.`,
     id: "kauan-ramos",
     nome: "Kauan Ramos Figueira",
     apelido: "Kauazão",
-    cor: "#CD0000",
+    cor: "#E63946",
     frase: "É a gurizadinha do mal.",
     fotos: ["img/kauan-ramos/ramos1.jpeg", "img/kauan-ramos/ramos2.jpeg", "img/kauan-ramos/ramos3.jpeg", "img/kauan-ramos/ramos4.jpeg", "img/kauan-ramos/ramos5.jpeg"],
     legendas: ["Viagem do Descubra", "Gurizes da PPI", "Coelho", "Os piá", "Cachorro"],  // 1 legenda por foto
@@ -376,7 +376,7 @@ Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de algu�
     apelido: "Pietro",
     cor: "#D7004",
     frase: "Algumas despedidas encerram capítulos, mas não apagam histórias.",
-    fotos: ["img/pietro/pietro1", "img/pietro/pietro2", "img/pietro/pietro3", "img/pietro/pietro4", "img/pietro/pietro5"],
+    fotos: ["img/pietro/pietro1.jpeg", "img/pietro/pietro2.jpeg", "img/pietro/pietro3.jpg", "img/pietro/pietro4.jpeg", "img/pietro/pietro5.jpeg"],
     legendas: ["Foto de perfil", "O início de tudo", "A ppi mais engraçada que participei", "Um dia qualquer de JEIF", "O último dia de aula com meu amor que conheci no iff"],  // 1 legenda por foto
     texto: `Chegou o momento de me despedir de uma das fases mais marcantes da minha vida: o IFFar.
 
