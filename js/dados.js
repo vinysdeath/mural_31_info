@@ -455,7 +455,7 @@ e quando voltar, eu tô logo aqui`,
     id: "rilary-lucero",
     nome: "Rilary Ribeiro Lucero",
     apelido: "Rilary",
-    cor: "#4d86eeff",
+    cor: "#9b111E",
     frase: "Eu nunca perco, é tudo troca, eu sempre deixo, o que é meu volta BK.",
     fotos: ["img/rilary.jpg", "", "", "", ""],
     legendas: ["Foto de perfil", "", "", "", ""],  // 1 legenda por foto
