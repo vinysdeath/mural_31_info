@@ -276,7 +276,7 @@ Instagram: @heitorstreck.`,
     legendas: ["Foto de perfil", "Gincana do 1º ano", "Feira de ciências", "Viagem de estudo", "Formatura"],  // 1 legenda por foto
     texto: `Aqui entra o texto livre enviado pelo aluno. Pode ser uma mensagem de despedida, uma memória favorita, um agradecimento.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:aluno@exemplo.com" },
       { rotulo: "Instagram", link: "https://instagram.com/seu-usuario" },
@@ -294,7 +294,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     legendas: [".", ".", ".", ".", "."],  // 1 legenda por foto
     texto: `Três anos parecem pouco tempo quando colocados no papel, mas, quando olho para trás, tenho a impressão de que vivi muito mais do que consigo organizar em palavras. Foram anos de encontros, despedidas, descobertas, conquistas e histórias que, de alguma forma, acabaram se tornando parte de mim. Houve momentos em que a escola foi muito mais do que um lugar para estudar: foi palco de experiências que jamais imaginei viver.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:kauapintom@gmail.com" },
       { rotulo: "Instagram", link: "https://instagram.com/Kauamdros_" }
@@ -341,7 +341,7 @@ A cada pessoa, lugar, encontro e memória que atravessou minha vida, deixo minha
 
 Sou feita de muitas histórias, e em cada uma delas existe um pouquinho de alguém que tornou a minha vida mais bonita..
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "lauradrmoreira@gmail.com" }
       
@@ -358,7 +358,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     legendas: ["Foto de perfil", "Mept", "Feira de ciências", "Fotos para a Formatura", "JEIF"],  // 1 legenda por foto
     texto: `Aqui é campeão da Mept, primeiro título de São Borja pela a Mostra de Foguetes, É OS CARDIAIS, 253 metros.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "luis.00019@aluno.iffar.edu.br" }
       
@@ -376,7 +376,7 @@ Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site sepa
     legendas: ["Foto de perfil", "Gincana do 3º ano", "Trote terceirão", "Trote times", "Formatura"],  // 1 legenda por foto
     texto: `Sem mensagem.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "luisfernandopflores@gmail.com" },
       
@@ -404,7 +404,7 @@ Obrigado, IFFar, por tudo que me proporcionou. Por cada momento, cada aprendizad
 
 O fim de uma etapa, o começo de novos caminhos e a certeza de que algumas lembranças serão eternas
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:pietro.55065@aluno.iffar.edu.br" }
     ]
@@ -516,7 +516,7 @@ e quando voltar, eu tô logo aqui`,
     apelido: "Vitinho",
     cor: "#3A6332",
     frase: "Não foi apenas sobre chegar ao final, mas sobre tudo o que nos tornamos durante o caminho.",
-    fotos: ["img/vitin/vitin1.jpg", "img/vitina/vitin2.jpg", "img/vitina/vitin3.jpg", "img/vitina/vitin4.jpg", "img/vitina/vitin5.jpg"],
+    fotos: ["img/vitin/vitin1.jpg", "img/vitin/vitin2.jpg", "img/vitin/vitin3.jpg", "img/vitin/vitin4.jpg", "img/vitin/vitin5.jpg"],
     legendas: ["Foto de perfil", "", "", "", ""],  // 1 legenda por foto
     texto: `<h3>Quem sou eu</h3>
 
@@ -530,7 +530,7 @@ e quando voltar, eu tô logo aqui`,
 
 Nem todos continuarão presentes no nosso dia a dia, mas todos terão um lugar nessa lembrança. Obrigado por fazerem parte de uma fase que, mesmo chegando ao fim, continuará viva nas nossas histórias. O tempo pode nos afastar, mas não apaga aquilo que vivemos.
 
-Para criar um novo parágrafo, deixe uma linha em branco, como esta. O site separa os parágrafos sozinho.`,
+.`,
     contatos: [                       // rótulo = texto do botão; link = para onde ele leva
       { rotulo: "E-mail", link: "mailto:vitor.15000@aluno.iffar.edu.br" },
       
